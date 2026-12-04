@@ -262,6 +262,13 @@ main {
   flex-shrink: 0;
 }
 
+.brand-wordmark {
+  width: auto;
+  height: 26px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
 .footer-brand .brand-mark__icon {
   height: 30px;
 }
